@@ -1,4 +1,4 @@
-# Hi, I'm Saksham 👋
+# Hi, I'm Saksham 
 
 ### B.Tech CSE (Data Science) Student | Developer | AI/ML Enthusiast | Hackathon Builder
 
@@ -8,7 +8,7 @@ I enjoy turning ideas into working projects, participating in hackathons, learni
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 - 🎓 B.Tech CSE (Data Science), Batch **2026–2030**
 - 💻 Interested in **Software Engineering, AI/ML, Data Science & Full-Stack Development**
@@ -21,19 +21,19 @@ I enjoy turning ideas into working projects, participating in hackathons, learni
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### 💻 Programming Languages
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,javascript" />
 </p>
 
-### 🌐 Web Development
+###  Web Development
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs" />
 </p>
 
-### 🤖 AI / ML / Data Science
+###  AI / ML / Data Science
 <p>
   <img src="https://skillicons.dev/icons?i=python" />
 </p>
@@ -48,17 +48,17 @@ I enjoy turning ideas into working projects, participating in hackathons, learni
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 </p>
 
-### ⚙️ Backend & APIs
+###  Backend & APIs
 <p>
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs" />
 </p>
 
-### 🗂️ Data Formats
+###  Data Formats
 <p>
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
 </p>
 
-### 🧰 Developer Tools
+###  Developer Tools
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify" />
 </p>
