@@ -68,7 +68,7 @@ I enjoy turning ideas into working projects, participating in hackathons, learni
   <img src="https://img.shields.io/badge/Terminal-241F31?style=for-the-badge&logo=gnometerminal&logoColor=white" />
 </p>
 
-### 🧪 Currently Working With
+###  Currently Working With
 
 `Python` • `Java` • `HTML` • `CSS` • `JavaScript` • `JSON` • `React` • `FastAPI` • `NumPy` • `Pandas` • `Matplotlib` • `Scikit-learn` • `OpenCV` • `Hugging Face` • `Google Colab` • `Git` • `GitHub` • `Git Bash` • `VS Code` • `Vercel` • `Netlify`
 
