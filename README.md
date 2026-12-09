@@ -74,7 +74,7 @@ I enjoy turning ideas into working projects, participating in hackathons, learni
 
 ---
 
-## 🧩 Data Structures & Algorithms
+##  Data Structures & Algorithms
 
 Currently practicing DSA with a focus on building strong problem-solving fundamentals.
 
