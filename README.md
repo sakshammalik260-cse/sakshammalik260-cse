@@ -23,7 +23,7 @@ I enjoy turning ideas into working projects, participating in hackathons, learni
 
 ##  Tech Stack
 
-### 💻 Programming Languages
+###  Programming Languages
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,javascript" />
 </p>
@@ -91,7 +91,7 @@ Topics I've worked with include:
 - Queues
 - Object-Oriented Programming
 
-### 🎯 Current Goal
+###  Current Goal
 **300+ DSA problems** while strengthening Java-based problem solving.
 
 ---
