@@ -96,7 +96,7 @@ Topics I've worked with include:
 
 ---
 
-## 🔥 Featured Projects
+##  Featured Projects
 
 ### 📡 Smart Scan Strategy for Electronic Warfare
 
