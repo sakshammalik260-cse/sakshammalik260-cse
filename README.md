@@ -176,7 +176,7 @@ System Design Basics
 
 ---
 
-## 🌍 Open Source
+##  Open Source
 
 I'm currently learning open source from the ground up and working toward becoming a meaningful contributor.
 
