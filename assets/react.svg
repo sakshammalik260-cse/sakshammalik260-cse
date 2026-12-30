@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="22" viewBox="0 0 69 22" role="img" aria-label="React">
+  <rect width="69" height="22" rx="5" fill="#232428"/>
+  <g fill="none" stroke="#fff" stroke-width="1.1">
+    <ellipse cx="14" cy="11" rx="8.5" ry="3.35"/>
+    <ellipse cx="14" cy="11" rx="8.5" ry="3.35" transform="rotate(60 14 11)"/>
+    <ellipse cx="14" cy="11" rx="8.5" ry="3.35" transform="rotate(-60 14 11)"/>
+  </g>
+  <circle cx="14" cy="11" r="1.6" fill="#fff"/>
+  <text x="28" y="15" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12" fill="#fff">React</text>
+</svg>

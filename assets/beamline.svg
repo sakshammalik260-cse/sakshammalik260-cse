@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="112" viewBox="0 0 760 112" role="img" aria-labelledby="title">
+  <title id="title">SM monogram with branching data flows</title>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#202124"/>
+      <stop offset="1" stop-color="#0c0d0f"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop stop-color="#686a70" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#83858c"/>
+      <stop offset="1" stop-color="#e3e4e7"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".85" fill="#fff" opacity=".12"/>
+    </pattern>
+    <g id="flow">
+      <g fill="none" stroke="url(#line)" stroke-width="1.4">
+        <path d="M0 24h106c32 0 32 32 64 32h142"/>
+        <path d="M0 88h106c32 0 32-32 64-32h142"/>
+        <path d="M0 56h312"/>
+        <path d="M172 56c32 0 32-32 64-32h54M172 56c32 0 32 32 64 32h54"/>
+      </g>
+      <g fill="#161719" stroke="#b6b8bd" stroke-width="1.5">
+        <circle cx="106" cy="24" r="4"/>
+        <circle cx="106" cy="88" r="4"/>
+        <circle cx="236" cy="24" r="4"/>
+        <circle cx="236" cy="88" r="4"/>
+      </g>
+      <circle cx="172" cy="56" r="5" fill="#e5e6ea"/>
+      <circle cx="312" cy="56" r="3" fill="#fff"/>
+    </g>
+  </defs>
+  <rect x=".5" y=".5" width="759" height="111" rx="13" fill="url(#panel)" stroke="#45474c"/>
+  <rect x="1" y="1" width="758" height="110" rx="12" fill="url(#grid)"/>
+  <use href="#flow"/>
+  <use href="#flow" transform="translate(760 0) scale(-1 1)"/>
+  <g fill="none" stroke="#f7f7f8" stroke-width="6" stroke-linejoin="round">
+    <path d="M374 36h-19a10 10 0 0 0 0 20h9a10 10 0 0 1 0 20h-20"/>
+    <path d="M385 79V36l15 22 15-22v43"/>
+  </g>
+</svg>

@@ -1,237 +1,128 @@
-# Hi, I'm Saksham 
-
-### B.Tech CSE (Data Science) Student | Developer | AI/ML Enthusiast | Hackathon Builder
-
-I'm a **Computer Science & Engineering (Data Science)** student at **JAIN (Deemed-to-be University), Bengaluru**, currently building my foundation in software engineering, AI/ML, data structures, full-stack development, and open source.
-
-I enjoy turning ideas into working projects, participating in hackathons, learning new technologies, and continuously improving my problem-solving skills.
-
----
-
-##  About Me
-
-- 🎓 B.Tech CSE (Data Science), Batch **2026–2030**
-- 💻 Interested in **Software Engineering, AI/ML, Data Science & Full-Stack Development**
-- 🧠 Currently strengthening **Java + DSA**, Python, development, and open-source skills
-- 🔨 Love building projects and prototypes through hackathons
-- 🌱 Learning more about **Open Source, Backend Development, Machine Learning & System Design**
-- 🎯 Long-term goal: become a strong software engineer and work on high-impact technology
-- 🏊 Former competitive swimmer and national-level medalist
-- ⚡ I believe in learning by building
-
----
-
-##  Tech Stack
-
-###  Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript" />
+<p align="center">
+  <img src="assets/beamline.svg" width="760" alt="SM monogram between two branching data flows">
 </p>
 
-###  Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs" />
-</p>
+<h1 align="center">Saksham Malik</h1>
 
-###  AI / ML / Data Science
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
-</p>
-
-###  Backend & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs" />
-</p>
-
-###  Data Formats
-<p>
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
-</p>
-
-###  Developer Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Git%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terminal-241F31?style=for-the-badge&logo=gnometerminal&logoColor=white" />
-</p>
-
-###  Currently Working With
-
-`Python` • `Java` • `HTML` • `CSS` • `JavaScript` • `JSON` • `React` • `FastAPI` • `NumPy` • `Pandas` • `Matplotlib` • `Scikit-learn` • `OpenCV` • `Hugging Face` • `Google Colab` • `Git` • `GitHub` • `Git Bash` • `VS Code` • `Vercel` • `Netlify`
-
----
-
-##  Data Structures & Algorithms
-
-Currently practicing DSA with a focus on building strong problem-solving fundamentals.
-
-Topics I've worked with include:
-
-- Arrays
-- Strings
-- HashMaps & Sets
-- Searching
-- Sorting
-- Recursion
-- Linked Lists
-- Stacks
-- Queues
-- Object-Oriented Programming
-
-###  Current Goal
-**300+ DSA problems** while strengthening Java-based problem solving.
-
----
-
-##  Featured Projects
-
-### 📡 Smart Scan Strategy for Electronic Warfare
-
-An AI/ML-based adaptive scanning system designed to improve signal interception in environments where reliable prior intelligence is unavailable.
-
-**Highlights**
-- Worked with large-scale HDF5 signal datasets
-- Built adaptive and ML-based scanning strategies
-- Compared Sequential, Logistic Regression, Random Forest, and adaptive scheduling approaches
-- Used metrics such as detection rate, coverage, intercept delay, F1 score, ROC-AUC, and PR-AUC
-- Developed an experimental pipeline with leakage-safe train/validation/test evaluation
-
-**Tech:** Python, Pandas, NumPy, Scikit-learn, HDF5, Machine Learning
-
----
-
-### 🏗️ ReBuild AI
-
-A mobile-first AI/computer-vision concept for sustainable building renovation and demolition.
-
-The system scans rooms or buildings and identifies reusable, recyclable, or disposable materials before renovation or demolition.
-
-**Planned capabilities**
-- Detect doors, windows, furniture, fixtures, tiles, glass, metals, cables, etc.
-- Estimate quantity and condition
-- Classify materials for reuse, recycling, or disposal
-- Generate material recovery plans
-- Create QR-based material passports
-- Support circular construction and waste reduction
-
-**Tech:** Python, FastAPI, YOLO, OpenCV, React / Flutter, PostgreSQL / Firebase
-
----
-
-### 🌆 CityPatch
-
-A civic-tech project focused on identifying, reporting, and managing urban infrastructure issues through a structured digital workflow.
-
-Built as part of a hackathon development sprint with emphasis on architecture, clean project structure, datasets, schema design, and iterative development.
-
-**Tech:** Python, Web Development, APIs, Git/GitHub
-
----
-
-## 🏆 Hackathons & Innovation
-
-I actively participate in hackathons because they push me to learn fast, collaborate, build under pressure, and solve real problems.
-
-Some of my experiences include:
-
-- **Smart India Hackathon**
-- **e-Yantra Innovation Challenge — IIT Bombay**
-- **Google Fund My Crazy 2026**
-- **IndustrySolve Idea-Thon / Product-a-Thon**
-- College-level innovation and technical competitions
-
-I especially enjoy working on ideas involving:
-
-`AI/ML` • `Sustainability` • `Computer Vision` • `Civic Tech` • `Data Science` • `Software Engineering`
-
----
-
-## 📚 Currently Learning
-
-```text
-Java + DSA
-Advanced Python
-Git & GitHub
-Open Source Contribution
-Machine Learning
-Backend Development
-React / JavaScript
-Linux & Terminal
-Computer Science Fundamentals
-System Design Basics
-```
-
----
-
-##  Open Source
-
-I'm currently learning open source from the ground up and working toward becoming a meaningful contributor.
-
-My goals include:
-
-- Understanding large codebases
-- Improving Git/GitHub workflows
-- Solving beginner-friendly issues
-- Contributing documentation and code
-- Participating in open-source programs such as GSoC
-
-## 📈 GitHub Stats
+<h3 align="center">Engineer. Developer. Builder.</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true" height="165" />
+  <strong>Apache Beam contributor</strong> working on data processing, backend systems, and software reliability.<br>
+  B.Tech in Computer Science and Engineering (Data Science) · Class of 2030<br>
+  JAIN (Deemed-to-be University) · Bengaluru, India
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" />
+  <a href="https://github.com/sakshammalik260-cse">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/saksham-cse/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sakshammalik260-cse/Saksham-portfolio">Portfolio source</a>
 </p>
 
-> Replace `YOUR_GITHUB_USERNAME` with your GitHub username.
+<p align="center"><em>Build with curiosity. Engineer with precision.</em></p>
 
----
+## About me
 
-## 🤝 Let's Connect
+I’m a computer science undergraduate working on reliable software for distributed systems. In Apache Beam’s Java and Python SDKs, I trace failures through a large production codebase, isolate the root cause, and write regression tests that reproduce the bug before I fix it.
 
-I'm always open to:
+One bug I investigated started with a shared dictionary. A vector search handler changed an input record’s metadata in place, so another branch of the pipeline could see the wrong values. That kind of interaction shapes how I design and test the backend services I build.
 
-- Collaborating on projects
-- Hackathon teams
-- Open-source contributions
-- Learning opportunities
-- Connecting with developers and builders
+## Open-source contributions
 
-<p>
-  <a href="https://www.linkedin.com/in/saksham-cse/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel" />
-  </a>
-</p>
+### [Apache Beam](https://github.com/apache/beam) · Apache Software Foundation
 
----
+**Merged changes**
 
-## 💭 Developer Mindset
+| Contribution | Engineering impact |
+| --- | --- |
+| **SpannerIO metadata**<br>Java · Cloud Spanner<br>[#41880](https://github.com/apache/beam/pull/41880) · Merged | Change streams can store metadata in a separate Google Cloud project. Existing pipelines still default to the source project. |
+| **DataFrame variance**<br>Python · Numerical correctness<br>[#42055](https://github.com/apache/beam/pull/42055) · Merged | Constant positive or negative infinity now yields `NaN` for variance. The zero-variance shortcut still applies to finite constants. |
+| **Vector search**<br>Python · BigQuery and Milvus<br>[#41990](https://github.com/apache/beam/pull/41990) · Merged | Both enrichment handlers now copy metadata, preserving the original input across pipeline branches. |
 
-> **Learn. Build. Break things. Fix them. Repeat.**
+**Active proposals**
 
-I'm still early in my journey, but I'm committed to improving every day and building the skills required to become a strong software engineer.
+| Proposed change | PR |
+| --- | --- |
+| **Python · DataFrames**<br>Align `corrwith()` results with their column names. Regression tests exercise different Python hash seeds to catch ordering errors. | [#42632](https://github.com/apache/beam/pull/42632)<br>Open |
+| **Python · Data quality**<br>Add a schema-aware `Expect` transform with declarative rules, structured violation records, and per-rule metrics. | [#41845](https://github.com/apache/beam/pull/41845)<br>Open |
+| **Java · Delta IO**<br>Align Hadoop dependencies within the Delta IO module for compatibility with newer Java runtimes. | [#42292](https://github.com/apache/beam/pull/42292)<br>Draft |
 
----
+[Full Apache Beam pull request history](https://github.com/apache/beam/pulls?q=is%3Apr+author%3Asakshammalik260-cse) · Statuses checked on 30 December 2026
 
-<p align="center">
-  <b>Thanks for visiting my profile! 🚀</b>
-</p>
+## Professional experience
+
+**Software Development Engineering Intern · PygenicArc**<br>
+November 2026 – Present
+
+## Featured projects
+
+### [LockIn](https://github.com/sakshammalik260-cse/LockIn) · In development
+
+I’m building a learning platform for engineering students. The backend models skill prerequisites, assessment evidence, and study plans using synthetic data. Personalized roadmaps and live AI assistance are planned for the student-facing product.
+
+`Next.js` · `TypeScript` · `Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Alembic` · `Docker`
+
+### [RebootX AI](https://github.com/sakshammalik260-cse/Rebootx-ai) · In development
+
+A self-hosted service for recovering failed automations. Temporal coordinates safety checks, retries, and outcome verification. A transactional outbox queues work alongside incident records. Recovery runs in simulation by default, with partial support for live n8n retries.
+
+`Python` · `FastAPI` · `Temporal` · `PostgreSQL` · `React` · `TypeScript` · `n8n`
+
+### [Smart RF Scan Scheduler](https://github.com/sakshammalik260-cse/smart-rf-scan-scheduler) · Research prototype
+
+A scheduler that chooses which frequency band to scan next. A trained random forest estimates activity from past observations, and a revisit rule limits how long a band can go unscanned. The repository includes a frozen inference package and a simulated receiver for experiments on synthetic HDF5 data.
+
+`Python` · `scikit-learn` · `NumPy` · `Pandas` · `h5py` · `FastAPI` · `React`
+
+### [VERITAS AI](https://github.com/sakshammalik260-cse/ANVATION-HELL-FIRE-) · MVP
+
+A contract review tool that compares PDF clauses with a policy playbook. It retrieves relevant rules using local embeddings, generates findings with Gemini, and checks the cited evidence against the extracted text.
+
+`Python` · `FastAPI` · `PyMuPDF` · `Ollama` · `Gemini` · `React`
+
+### [Saksham Portfolio](https://github.com/sakshammalik260-cse/Saksham-portfolio) · Local build
+
+An interactive portfolio that morphs a particle portrait as the reader scrolls. On supported mobile browsers, a worker renders the portrait with OffscreenCanvas to keep the main thread responsive. A static image serves as a fallback.
+
+`Next.js` · `TypeScript` · `Three.js` · `WebGL` · `OffscreenCanvas`
+
+## Technical stack
+
+| Area | Tools and techniques I use |
+| --- | --- |
+| Languages | ![Python](assets/python.svg) · Java, JavaScript, TypeScript, SQL, Bash |
+| Backend | ![FastAPI](assets/fastapi.svg) · REST APIs, SQLAlchemy, Alembic |
+| Data engineering | Apache Beam, Pandas, NumPy, PostgreSQL |
+| Frontend | ![React](assets/react.svg) · Next.js, HTML, CSS |
+| Infrastructure and tools | ![Docker](assets/docker.svg) · Linux, WSL2, Git, GitHub, VS Code |
+| AI and machine learning | scikit-learn, OpenCV, Hugging Face |
+| Testing and quality | pytest, unit tests, regression tests, debugging, static analysis |
+
+**Currently exploring** · Distributed systems, streaming architectures, Apache Kafka, Apache Flink, Kubernetes, AWS, and system design.
+
+## Achievements and hackathons
+
+- **Google Fund My Crazy 2026** · National rank 19 with [CityPatch](https://github.com/sakshammalik260-cse/citypatch), a civic infrastructure concept for reporting and managing urban issues.
+- **Smart India Hackathon 2026** · Selected in the university’s internal round.
+- **ANVATION 2026** · Built VERITAS AI for contract review.
+- **e-Yantra Innovation Challenge** at IIT Bombay and **IndustrySolve** · Participant.
+- **INCEPTRIX 2027** · Developing LockIn for the upcoming event.
+
+## Current engineering focus
+
+- **Open source** · Investigating how Beam handles column alignment, invalid records, and dependency compatibility across SDKs.
+- **Backend engineering** · Building LockIn’s planning workflows and testing how changes in assessment evidence affect skill estimates.
+- **Computer science fundamentals** · Practicing data structures and algorithms in Java and studying how distributed systems handle ordering and failure.
+
+## GitHub activity
+
+In December 2026, I merged [LockIn’s project recommendation workflow](https://github.com/sakshammalik260-cse/LockIn/pull/46) and [GitHub integration](https://github.com/sakshammalik260-cse/LockIn/pull/50). Both run against synthetic data during development.
+
+[Contribution calendar](https://github.com/sakshammalik260-cse) · [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Asakshammalik260-cse) · [Public repositories](https://github.com/sakshammalik260-cse?tab=repositories)
+
+## Connect
+
+I’m interested in collaborating on open-source infrastructure, backend services, and data processing.
+
+[GitHub](https://github.com/sakshammalik260-cse) · [LinkedIn](https://www.linkedin.com/in/saksham-cse/) · [Portfolio source](https://github.com/sakshammalik260-cse/Saksham-portfolio)
